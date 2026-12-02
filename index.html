@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Naveenkumar S | RTL Design and Verification Engineer</title>
+  <meta name="description" content="Portfolio of Naveenkumar S, a VLSI student and RTL design and verification engineer building embedded and web projects." />
+  <meta name="theme-color" content="#120a1f" />
+
+  <!-- Link previews (WhatsApp, LinkedIn...). Add an og:image URL after you deploy. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Naveenkumar S | RTL Design and Verification Engineer" />
+  <meta property="og:description" content="Portfolio of Naveenkumar S, a VLSI student and RTL design and verification engineer building embedded and web projects." />
+
+  <!-- Simple built-in favicon (a pista green square on deep purple) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120a1f'/%3E%3Crect x='8' y='8' width='16' height='16' fill='none' stroke='%239ad46a' stroke-width='2.5'/%3E%3C/svg%3E" />
+
+  <!-- Tells the CSS that JavaScript works, so the scroll animations can start hidden -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- Fonts: Sora (headings and body) + JetBrains Mono (small techy details) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a class="skip" href="#top">Skip to content</a>
+
+  <!-- ===== 3D BACKGROUND (hero3d.js draws the cube inside #bg3d) ===== -->
+  <div class="bg" id="bg3d" aria-hidden="true"></div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="nav">
+    <a class="nav__brand" href="#top">&lt;NAVEENKUMAR S /&gt;</a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top" tabindex="-1">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="hero__hello">Welcome to S Naveenkumar's portfolio</p>
+        <h1 class="hero__name">NAVEENKUMAR S</h1>
+        <p class="hero__role">RTL design and verification engineer</p>
+        <p class="hero__intro">VLSI student building embedded projects.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">View projects</a>
+          <a class="btn btn--ghost" href="resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <h2 class="section__title reveal">About me</h2>
+      <div class="about reveal">
+        <div class="about__text panel">
+          <p>I am Naveenkumar S., an enthusiastic engineering student who is passionate about technology, innovation, and problem-solving. I have a foundational knowledge of C and Python programming and practical experience in developing both hardware and software projects.</p>
+          <p>My hardware work includes an Arduino-based fire and smoke detection system and an automatic gas leakage detection and knob closure mechanism. In software, I built FreshCartA2, a website focused on a convenient online shopping experience.</p>
+          <p>I believe practical learning is the key to becoming a skilled engineer. I enjoy exploring new technologies, working on challenging projects, collaborating with teams, and turning creative ideas into working solutions. I am open to internships and freelance work.</p>
+        </div>
+        <!-- To change the photo: replace images/naveen.webp (keep the same name) or edit the src below -->
+        <div class="about__photo">
+          <img src="images/naveen.webp" alt="Photo of Naveenkumar S" width="640" height="640" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills">
+      <h2 class="section__title reveal">Skills</h2>
+      <div class="skills reveal">
+        <div class="skills__group panel">
+          <h3 class="skills__title">Languages</h3>
+          <ul class="chips">
+            <li>C</li>
+            <li>Python</li>
+            <li>Verilog</li>
+          </ul>
+        </div>
+        <div class="skills__group panel">
+          <h3 class="skills__title">Tools</h3>
+          <ul class="chips">
+            <li>GitHub</li>
+            <li>VS Code</li>
+            <li>MS Office</li>
+            <li>Canva</li>
+            <li>Adobe Illustrator</li>
+            <li>Photoshop</li>
+          </ul>
+        </div>
+        <div class="skills__group panel">
+          <h3 class="skills__title">Other</h3>
+          <ul class="chips">
+            <li>Graphic design</li>
+            <li>Prompting</li>
+            <li>Design thinking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <h2 class="section__title reveal">Projects</h2>
+      <!-- To add a project: copy one <article class="card">
+          <div class="card__image" role="img" aria-label="Placeholder for a project screenshot">
+            <span>Screenshot coming soon</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Flame and Smoke Sensor</h3>
+            <p class="card__text">Arduino-based system that detects flame and smoke to give an early fire warning.</p>
+            <ul class="chips chips--small">
+              <li>C</li>
+              <li>Arduino</li>
+              <li>Smoke sensor</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/NaveenKumar-3121" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__image" role="img" aria-label="Placeholder for a project screenshot">
+            <span>Screenshot coming soon</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Gas Leakage Automatic Knob Closure</h3>
+            <p class="card__text">Detects a gas leak and automatically closes the gas knob using a servo motor.</p>
+            <ul class="chips chips--small">
+              <li>C</li>
+              <li>Arduino</li>
+              <li>Servo motor</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/NaveenKumar-3121" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__image" role="img" aria-label="Placeholder for a project screenshot">
+            <span>Screenshot coming soon</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">FreshCartA2</h3>
+            <p class="card__text">Website project that gives a convenient online shopping experience.</p>
+            <ul class="chips chips--small">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/NaveenKumar-3121" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="card card--soon">
+          <div class="card__image" role="img" aria-label="Placeholder for an upcoming project">
+            <span>Coming soon</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Next project</h3>
+            <p class="card__text">Something new is being built. Check back soon.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== RESUME / EDUCATION ===== -->
+    <section class="section" id="resume">
+      <h2 class="section__title reveal">Resume</h2>
+      <div class="resume panel reveal">
+        <ul class="timeline">
+          <li class="timeline__item">
+            <p class="timeline__when">Present</p>
+            <h3 class="timeline__what">B.E. Electrical and Electronics Engineering (VLSI)</h3>
+            <p class="timeline__where">KPR Institute of Engineering and Technology, Coimbatore (1st year)</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__when">School</p>
+            <h3 class="timeline__what">ZKM Matric Hr Sec School, Theni</h3>
+            <p class="timeline__where">10th: 98.2% | 12th: 92.6%</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__when">Event</p>
+            <h3 class="timeline__what">Smart India Hackathon (SIH)</h3>
+            <p class="timeline__where">National level event held at PSG Tech</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__when">Events</p>
+            <h3 class="timeline__what">Intra-college events</h3>
+            <p class="timeline__where">Participant</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__when">Certifications</p>
+            <h3 class="timeline__what">IBM, Cisco and AWS online courses</h3>
+            <p class="timeline__where">Completed</p>
+          </li>
+        </ul>
+        <!-- To update the resume: replace the file resume.pdf (keep the same name) -->
+        <a class="btn btn--primary" href="resume.pdf" download>Download resume</a>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact">
+      <h2 class="section__title reveal">Contact</h2>
+      <div class="contact panel reveal">
+        <p class="contact__text">Open to internships and freelance work.</p>
+        <div class="contact__email">
+          <span class="contact__address" id="emailAddress">snkumar3121@gmail.com</span>
+          <button class="btn btn--primary" type="button" id="copyEmail">Copy email</button>
+        </div>
+        <div class="contact__links">
+          <a class="btn btn--ghost" href="mailto:snkumar3121@gmail.com">Open mail app</a>
+          <a class="btn btn--ghost" href="https://github.com/NaveenKumar-3121" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/naveen-kumar-s-105b07431" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <p class="contact__status" id="copyStatus" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> NAVEENKUMAR S</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
